@@ -7,7 +7,7 @@
 #
 ###################### YOUR CODE BELOW THIS LINE #######################
 
-newList = None
+newList = [1, 2, 3 ]
 
 ########################################################################
 
@@ -31,7 +31,8 @@ appendElement = "ok?"
 #
 ###################### YOUR CODE BELOW THIS LINE #######################
 
-listCopy = None
+listCopy = list1[:]
+listCopy.append(appendElement)
 
 ########################################################################
 
@@ -47,14 +48,13 @@ listCopy = None
 #  This is how round-robin functionality is implemented in apps that
 #  involve "taking turns"
 import random
-cycleMe = list(range(1, random.randint(5, 15)))
+c = list(range(1, random.randint(5, 15)))
 #  ^Note how easy it is to create an list of random length in Py over JS
 #  cycleMeCopy is just a copy of the 'cycleMe' list used for checking answers,
 #  please ignore it
 cycleMeCopy = list(cycleMe)
 #
 ###################### YOUR CODE BELOW THIS LINE #######################
-
 
 
 ########################################################################
@@ -74,7 +74,7 @@ keepMe = clearJustMe
 #
 ###################### YOUR CODE BELOW THIS LINE #######################
 
-
+clearJustMe = []
 
 ########################################################################
 
@@ -93,7 +93,7 @@ loseMe = clearAll
 #
 ###################### YOUR CODE BELOW THIS LINE #######################
 
-
+clearAll.clear()
 
 ########################################################################
 
@@ -111,7 +111,8 @@ allScoresCopy = list(allScores)
 #
 ###################### YOUR CODE BELOW THIS LINE #######################
 
-top3Scores = None
+top3Scores = allScores.sort[reverse == True]
+top3Scores = allScores[0:3]
 
 ########################################################################
 
